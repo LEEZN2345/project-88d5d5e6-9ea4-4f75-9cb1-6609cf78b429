@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -42,12 +43,13 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
-  console.error(error);
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
+  const err = error as Error;
+  console.error(err);
   const router = useRouter();
   useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
+    reportLovableError(err, { boundary: "tanstack_root_error_component" });
+  }, [err]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -62,7 +64,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
         <details className="mt-3 text-left text-[11px] text-muted-foreground">
           <summary className="cursor-pointer">错误详情</summary>
           <pre className="mt-2 max-h-40 overflow-auto rounded bg-muted/60 p-2 text-[10px] leading-snug">
-            {error.message}
+            {err.message}
           </pre>
         </details>
         <div className="mt-5 flex flex-col gap-2">

@@ -9,179 +9,89 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WithdrawRouteImport } from './routes/withdraw'
-import { Route as SupportRouteImport } from './routes/support'
-import { Route as SettingsRouteImport } from './routes/settings'
-import { Route as PointsRulesRouteImport } from './routes/points-rules'
-import { Route as PointsRouteImport } from './routes/points'
-import { Route as NewArrivalsRouteImport } from './routes/new-arrivals'
-import { Route as MembershipRouteImport } from './routes/membership'
-import { Route as MeRouteImport } from './routes/me'
-import { Route as KycRouteImport } from './routes/kyc'
-import { Route as InviteRulesRouteImport } from './routes/invite-rules'
-import { Route as HotShopsRouteImport } from './routes/hot-shops'
-import { Route as GuideRouteImport } from './routes/guide'
-import { Route as GroupsRouteImport } from './routes/groups'
-import { Route as FavoritesRouteImport } from './routes/favorites'
-import { Route as DiscountsRouteImport } from './routes/discounts'
-import { Route as CommissionRouteImport } from './routes/commission'
-import { Route as CheckoutRouteImport } from './routes/checkout'
-import { Route as CartRouteImport } from './routes/cart'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AddressesRouteImport } from './routes/addresses'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ShopsIndexRouteImport } from './routes/shops.index'
-import { Route as OrdersIndexRouteImport } from './routes/orders.index'
-import { Route as ExchangesIndexRouteImport } from './routes/exchanges.index'
-import { Route as DiscoverIndexRouteImport } from './routes/discover.index'
-import { Route as AuthIndexRouteImport } from './routes/auth.index'
+import { Route as AddressesRouteImport } from './routes/addresses'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as CartRouteImport } from './routes/cart'
+import { Route as CheckoutRouteImport } from './routes/checkout'
+import { Route as CommissionRouteImport } from './routes/commission'
+import { Route as DiscountsRouteImport } from './routes/discounts'
+import { Route as FavoritesRouteImport } from './routes/favorites'
+import { Route as GroupsRouteImport } from './routes/groups'
+import { Route as GuideRouteImport } from './routes/guide'
+import { Route as HotShopsRouteImport } from './routes/hot-shops'
+import { Route as InviteRulesRouteImport } from './routes/invite-rules'
+import { Route as KycRouteImport } from './routes/kyc'
+import { Route as MeRouteImport } from './routes/me'
+import { Route as MembershipRouteImport } from './routes/membership'
+import { Route as NewArrivalsRouteImport } from './routes/new-arrivals'
+import { Route as PointsRouteImport } from './routes/points'
+import { Route as PointsRulesRouteImport } from './routes/points-rules'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as SupportRouteImport } from './routes/support'
+import { Route as WithdrawRouteImport } from './routes/withdraw'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
-import { Route as ShopsIdRouteImport } from './routes/shops.$id'
-import { Route as ProductsIdRouteImport } from './routes/products.$id'
-import { Route as PointsHistoryRouteImport } from './routes/points.history'
-import { Route as OrdersIdRouteImport } from './routes/orders.$id'
-import { Route as MePromoLinksRouteImport } from './routes/me.promo-links'
-import { Route as MePostsRouteImport } from './routes/me.posts'
-import { Route as LogisticsIdRouteImport } from './routes/logistics.$id'
-import { Route as ExchangesIdRouteImport } from './routes/exchanges.$id'
-import { Route as DiscoverPublishedRouteImport } from './routes/discover.published'
-import { Route as DiscoverNewRouteImport } from './routes/discover.new'
-import { Route as DiscoverPostIdRouteImport } from './routes/discover.$postId'
-import { Route as CategoriesIdRouteImport } from './routes/categories.$id'
-import { Route as AuthWelcomeRouteImport } from './routes/auth.welcome'
-import { Route as AuthPlanRouteImport } from './routes/auth.plan'
-import { Route as AuthPayRouteImport } from './routes/auth.pay'
-import { Route as AdminUsersRouteImport } from './routes/admin.users'
-import { Route as AdminUserTagsRouteImport } from './routes/admin.user-tags'
-import { Route as AdminStockRouteImport } from './routes/admin.stock'
-import { Route as AdminStaffRouteImport } from './routes/admin.staff'
-import { Route as AdminSignInRouteImport } from './routes/admin.sign-in'
-import { Route as AdminShopsRouteImport } from './routes/admin.shops'
-import { Route as AdminShippingRouteImport } from './routes/admin.shipping'
-import { Route as AdminRankRouteImport } from './routes/admin.rank'
-import { Route as AdminPointsRulesRouteImport } from './routes/admin.points-rules'
-import { Route as AdminPointsMallRouteImport } from './routes/admin.points-mall'
-import { Route as AdminPaymentAccountsRouteImport } from './routes/admin.payment-accounts'
-import { Route as AdminOrdersRouteImport } from './routes/admin.orders'
-import { Route as AdminInvitesRouteImport } from './routes/admin.invites'
-import { Route as AdminHomeDecorationRouteImport } from './routes/admin.home-decoration'
-import { Route as AdminGuideRouteImport } from './routes/admin.guide'
-import { Route as AdminGroupsRouteImport } from './routes/admin.groups'
-import { Route as AdminFeedbackRouteImport } from './routes/admin.feedback'
-import { Route as AdminConfigRouteImport } from './routes/admin.config'
-import { Route as AdminCommissionRouteImport } from './routes/admin.commission'
-import { Route as AdminCategoriesRouteImport } from './routes/admin.categories'
-import { Route as AdminBannersRouteImport } from './routes/admin.banners'
-import { Route as AdminAnalyticsRouteImport } from './routes/admin.analytics'
 import { Route as AdminAfterSalesRouteImport } from './routes/admin.after-sales'
-import { Route as AdminProductsIndexRouteImport } from './routes/admin.products.index'
-import { Route as OrdersIdExchangeRouteImport } from './routes/orders.$id.exchange'
-import { Route as AdminUsersIdRouteImport } from './routes/admin.users.$id'
-import { Route as AdminShopsIdRouteImport } from './routes/admin.shops.$id'
-import { Route as AdminRefundsIdRouteImport } from './routes/admin.refunds.$id'
-import { Route as AdminProductsNewRouteImport } from './routes/admin.products.new'
-import { Route as AdminProductsIdRouteImport } from './routes/admin.products.$id'
-import { Route as AdminPaymentAccountsIdRouteImport } from './routes/admin.payment-accounts.$id'
-import { Route as AdminOrdersIdRouteImport } from './routes/admin.orders.$id'
-import { Route as AdminFeedbackIdRouteImport } from './routes/admin.feedback.$id'
-import { Route as AdminExchangesIdRouteImport } from './routes/admin.exchanges.$id'
-import { Route as AdminBannersNewRouteImport } from './routes/admin.banners.new'
+import { Route as AdminAnalyticsRouteImport } from './routes/admin.analytics'
+import { Route as AdminBannersRouteImport } from './routes/admin.banners'
+import { Route as AdminCategoriesRouteImport } from './routes/admin.categories'
+import { Route as AdminCommissionRouteImport } from './routes/admin.commission'
+import { Route as AdminConfigRouteImport } from './routes/admin.config'
+import { Route as AdminFeedbackRouteImport } from './routes/admin.feedback'
+import { Route as AdminGroupsRouteImport } from './routes/admin.groups'
+import { Route as AdminGuideRouteImport } from './routes/admin.guide'
+import { Route as AdminHomeDecorationRouteImport } from './routes/admin.home-decoration'
+import { Route as AdminInvitesRouteImport } from './routes/admin.invites'
+import { Route as AdminOrdersRouteImport } from './routes/admin.orders'
+import { Route as AdminPaymentAccountsRouteImport } from './routes/admin.payment-accounts'
+import { Route as AdminPointsMallRouteImport } from './routes/admin.points-mall'
+import { Route as AdminPointsRulesRouteImport } from './routes/admin.points-rules'
+import { Route as AdminRankRouteImport } from './routes/admin.rank'
+import { Route as AdminShippingRouteImport } from './routes/admin.shipping'
+import { Route as AdminShopsRouteImport } from './routes/admin.shops'
+import { Route as AdminSignInRouteImport } from './routes/admin.sign-in'
+import { Route as AdminStaffRouteImport } from './routes/admin.staff'
+import { Route as AdminStockRouteImport } from './routes/admin.stock'
+import { Route as AdminUserTagsRouteImport } from './routes/admin.user-tags'
+import { Route as AdminUsersRouteImport } from './routes/admin.users'
+import { Route as AuthIndexRouteImport } from './routes/auth.index'
+import { Route as AuthPayRouteImport } from './routes/auth.pay'
+import { Route as AuthPlanRouteImport } from './routes/auth.plan'
+import { Route as AuthWelcomeRouteImport } from './routes/auth.welcome'
+import { Route as CategoriesIdRouteImport } from './routes/categories.$id'
+import { Route as DiscoverIndexRouteImport } from './routes/discover.index'
+import { Route as DiscoverPostIdRouteImport } from './routes/discover.$postId'
+import { Route as DiscoverNewRouteImport } from './routes/discover.new'
+import { Route as DiscoverPublishedRouteImport } from './routes/discover.published'
+import { Route as ExchangesIndexRouteImport } from './routes/exchanges.index'
+import { Route as ExchangesIdRouteImport } from './routes/exchanges.$id'
+import { Route as LogisticsIdRouteImport } from './routes/logistics.$id'
+import { Route as MePostsRouteImport } from './routes/me.posts'
+import { Route as MePromoLinksRouteImport } from './routes/me.promo-links'
+import { Route as OrdersIndexRouteImport } from './routes/orders.index'
+import { Route as OrdersIdRouteImport } from './routes/orders.$id'
+import { Route as PointsHistoryRouteImport } from './routes/points.history'
+import { Route as ProductsIdRouteImport } from './routes/products.$id'
+import { Route as ShopsIndexRouteImport } from './routes/shops.index'
+import { Route as ShopsIdRouteImport } from './routes/shops.$id'
 import { Route as AdminBannersIdRouteImport } from './routes/admin.banners.$id'
+import { Route as AdminBannersNewRouteImport } from './routes/admin.banners.new'
+import { Route as AdminExchangesIdRouteImport } from './routes/admin.exchanges.$id'
+import { Route as AdminFeedbackIdRouteImport } from './routes/admin.feedback.$id'
+import { Route as AdminOrdersIdRouteImport } from './routes/admin.orders.$id'
+import { Route as AdminPaymentAccountsIdRouteImport } from './routes/admin.payment-accounts.$id'
+import { Route as AdminProductsIndexRouteImport } from './routes/admin.products.index'
+import { Route as AdminProductsIdRouteImport } from './routes/admin.products.$id'
+import { Route as AdminProductsNewRouteImport } from './routes/admin.products.new'
+import { Route as AdminRefundsIdRouteImport } from './routes/admin.refunds.$id'
+import { Route as AdminShopsIdRouteImport } from './routes/admin.shops.$id'
+import { Route as AdminUsersIdRouteImport } from './routes/admin.users.$id'
+import { Route as OrdersIdExchangeRouteImport } from './routes/orders.$id.exchange'
 import { Route as AdminUsersIdPointsRouteImport } from './routes/admin.users.$id.points'
 
-const WithdrawRoute = WithdrawRouteImport.update({
-  id: '/withdraw',
-  path: '/withdraw',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SupportRoute = SupportRouteImport.update({
-  id: '/support',
-  path: '/support',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SettingsRoute = SettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PointsRulesRoute = PointsRulesRouteImport.update({
-  id: '/points-rules',
-  path: '/points-rules',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PointsRoute = PointsRouteImport.update({
-  id: '/points',
-  path: '/points',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NewArrivalsRoute = NewArrivalsRouteImport.update({
-  id: '/new-arrivals',
-  path: '/new-arrivals',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MembershipRoute = MembershipRouteImport.update({
-  id: '/membership',
-  path: '/membership',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MeRoute = MeRouteImport.update({
-  id: '/me',
-  path: '/me',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KycRoute = KycRouteImport.update({
-  id: '/kyc',
-  path: '/kyc',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const InviteRulesRoute = InviteRulesRouteImport.update({
-  id: '/invite-rules',
-  path: '/invite-rules',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HotShopsRoute = HotShopsRouteImport.update({
-  id: '/hot-shops',
-  path: '/hot-shops',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GuideRoute = GuideRouteImport.update({
-  id: '/guide',
-  path: '/guide',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GroupsRoute = GroupsRouteImport.update({
-  id: '/groups',
-  path: '/groups',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FavoritesRoute = FavoritesRouteImport.update({
-  id: '/favorites',
-  path: '/favorites',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DiscountsRoute = DiscountsRouteImport.update({
-  id: '/discounts',
-  path: '/discounts',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CommissionRoute = CommissionRouteImport.update({
-  id: '/commission',
-  path: '/commission',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CheckoutRoute = CheckoutRouteImport.update({
-  id: '/checkout',
-  path: '/checkout',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CartRoute = CartRouteImport.update({
-  id: '/cart',
-  path: '/cart',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AddressesRoute = AddressesRouteImport.update({
@@ -189,224 +99,104 @@ const AddressesRoute = AddressesRouteImport.update({
   path: '/addresses',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ShopsIndexRoute = ShopsIndexRouteImport.update({
-  id: '/shops/',
-  path: '/shops/',
+const CartRoute = CartRouteImport.update({
+  id: '/cart',
+  path: '/cart',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OrdersIndexRoute = OrdersIndexRouteImport.update({
-  id: '/orders/',
-  path: '/orders/',
+const CheckoutRoute = CheckoutRouteImport.update({
+  id: '/checkout',
+  path: '/checkout',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ExchangesIndexRoute = ExchangesIndexRouteImport.update({
-  id: '/exchanges/',
-  path: '/exchanges/',
+const CommissionRoute = CommissionRouteImport.update({
+  id: '/commission',
+  path: '/commission',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DiscoverIndexRoute = DiscoverIndexRouteImport.update({
-  id: '/discover/',
-  path: '/discover/',
+const DiscountsRoute = DiscountsRouteImport.update({
+  id: '/discounts',
+  path: '/discounts',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthIndexRoute = AuthIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => AuthRoute,
+const FavoritesRoute = FavoritesRouteImport.update({
+  id: '/favorites',
+  path: '/favorites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GroupsRoute = GroupsRouteImport.update({
+  id: '/groups',
+  path: '/groups',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuideRoute = GuideRouteImport.update({
+  id: '/guide',
+  path: '/guide',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HotShopsRoute = HotShopsRouteImport.update({
+  id: '/hot-shops',
+  path: '/hot-shops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InviteRulesRoute = InviteRulesRouteImport.update({
+  id: '/invite-rules',
+  path: '/invite-rules',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KycRoute = KycRouteImport.update({
+  id: '/kyc',
+  path: '/kyc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MeRoute = MeRouteImport.update({
+  id: '/me',
+  path: '/me',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MembershipRoute = MembershipRouteImport.update({
+  id: '/membership',
+  path: '/membership',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewArrivalsRoute = NewArrivalsRouteImport.update({
+  id: '/new-arrivals',
+  path: '/new-arrivals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PointsRoute = PointsRouteImport.update({
+  id: '/points',
+  path: '/points',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PointsRulesRoute = PointsRulesRouteImport.update({
+  id: '/points-rules',
+  path: '/points-rules',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SupportRoute = SupportRouteImport.update({
+  id: '/support',
+  path: '/support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WithdrawRoute = WithdrawRouteImport.update({
+  id: '/withdraw',
+  path: '/withdraw',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
   id: '/admin/',
   path: '/admin/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ShopsIdRoute = ShopsIdRouteImport.update({
-  id: '/shops/$id',
-  path: '/shops/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ProductsIdRoute = ProductsIdRouteImport.update({
-  id: '/products/$id',
-  path: '/products/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PointsHistoryRoute = PointsHistoryRouteImport.update({
-  id: '/history',
-  path: '/history',
-  getParentRoute: () => PointsRoute,
-} as any)
-const OrdersIdRoute = OrdersIdRouteImport.update({
-  id: '/orders/$id',
-  path: '/orders/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MePromoLinksRoute = MePromoLinksRouteImport.update({
-  id: '/promo-links',
-  path: '/promo-links',
-  getParentRoute: () => MeRoute,
-} as any)
-const MePostsRoute = MePostsRouteImport.update({
-  id: '/posts',
-  path: '/posts',
-  getParentRoute: () => MeRoute,
-} as any)
-const LogisticsIdRoute = LogisticsIdRouteImport.update({
-  id: '/logistics/$id',
-  path: '/logistics/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ExchangesIdRoute = ExchangesIdRouteImport.update({
-  id: '/exchanges/$id',
-  path: '/exchanges/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DiscoverPublishedRoute = DiscoverPublishedRouteImport.update({
-  id: '/discover/published',
-  path: '/discover/published',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DiscoverNewRoute = DiscoverNewRouteImport.update({
-  id: '/discover/new',
-  path: '/discover/new',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DiscoverPostIdRoute = DiscoverPostIdRouteImport.update({
-  id: '/discover/$postId',
-  path: '/discover/$postId',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CategoriesIdRoute = CategoriesIdRouteImport.update({
-  id: '/categories/$id',
-  path: '/categories/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthWelcomeRoute = AuthWelcomeRouteImport.update({
-  id: '/welcome',
-  path: '/welcome',
-  getParentRoute: () => AuthRoute,
-} as any)
-const AuthPlanRoute = AuthPlanRouteImport.update({
-  id: '/plan',
-  path: '/plan',
-  getParentRoute: () => AuthRoute,
-} as any)
-const AuthPayRoute = AuthPayRouteImport.update({
-  id: '/pay',
-  path: '/pay',
-  getParentRoute: () => AuthRoute,
-} as any)
-const AdminUsersRoute = AdminUsersRouteImport.update({
-  id: '/admin/users',
-  path: '/admin/users',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminUserTagsRoute = AdminUserTagsRouteImport.update({
-  id: '/admin/user-tags',
-  path: '/admin/user-tags',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminStockRoute = AdminStockRouteImport.update({
-  id: '/admin/stock',
-  path: '/admin/stock',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminStaffRoute = AdminStaffRouteImport.update({
-  id: '/admin/staff',
-  path: '/admin/staff',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminSignInRoute = AdminSignInRouteImport.update({
-  id: '/admin/sign-in',
-  path: '/admin/sign-in',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminShopsRoute = AdminShopsRouteImport.update({
-  id: '/admin/shops',
-  path: '/admin/shops',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminShippingRoute = AdminShippingRouteImport.update({
-  id: '/admin/shipping',
-  path: '/admin/shipping',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminRankRoute = AdminRankRouteImport.update({
-  id: '/admin/rank',
-  path: '/admin/rank',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminPointsRulesRoute = AdminPointsRulesRouteImport.update({
-  id: '/admin/points-rules',
-  path: '/admin/points-rules',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminPointsMallRoute = AdminPointsMallRouteImport.update({
-  id: '/admin/points-mall',
-  path: '/admin/points-mall',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminPaymentAccountsRoute = AdminPaymentAccountsRouteImport.update({
-  id: '/admin/payment-accounts',
-  path: '/admin/payment-accounts',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminOrdersRoute = AdminOrdersRouteImport.update({
-  id: '/admin/orders',
-  path: '/admin/orders',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminInvitesRoute = AdminInvitesRouteImport.update({
-  id: '/admin/invites',
-  path: '/admin/invites',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminHomeDecorationRoute = AdminHomeDecorationRouteImport.update({
-  id: '/admin/home-decoration',
-  path: '/admin/home-decoration',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminGuideRoute = AdminGuideRouteImport.update({
-  id: '/admin/guide',
-  path: '/admin/guide',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminGroupsRoute = AdminGroupsRouteImport.update({
-  id: '/admin/groups',
-  path: '/admin/groups',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminFeedbackRoute = AdminFeedbackRouteImport.update({
-  id: '/admin/feedback',
-  path: '/admin/feedback',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminConfigRoute = AdminConfigRouteImport.update({
-  id: '/admin/config',
-  path: '/admin/config',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminCommissionRoute = AdminCommissionRouteImport.update({
-  id: '/admin/commission',
-  path: '/admin/commission',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminCategoriesRoute = AdminCategoriesRouteImport.update({
-  id: '/admin/categories',
-  path: '/admin/categories',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminBannersRoute = AdminBannersRouteImport.update({
-  id: '/admin/banners',
-  path: '/admin/banners',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
-  id: '/admin/analytics',
-  path: '/admin/analytics',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminAfterSalesRoute = AdminAfterSalesRouteImport.update({
@@ -414,34 +204,249 @@ const AdminAfterSalesRoute = AdminAfterSalesRouteImport.update({
   path: '/admin/after-sales',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminAnalyticsRoute = AdminAnalyticsRouteImport.update({
+  id: '/admin/analytics',
+  path: '/admin/analytics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminBannersRoute = AdminBannersRouteImport.update({
+  id: '/admin/banners',
+  path: '/admin/banners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminCategoriesRoute = AdminCategoriesRouteImport.update({
+  id: '/admin/categories',
+  path: '/admin/categories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminCommissionRoute = AdminCommissionRouteImport.update({
+  id: '/admin/commission',
+  path: '/admin/commission',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminConfigRoute = AdminConfigRouteImport.update({
+  id: '/admin/config',
+  path: '/admin/config',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminFeedbackRoute = AdminFeedbackRouteImport.update({
+  id: '/admin/feedback',
+  path: '/admin/feedback',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminGroupsRoute = AdminGroupsRouteImport.update({
+  id: '/admin/groups',
+  path: '/admin/groups',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminGuideRoute = AdminGuideRouteImport.update({
+  id: '/admin/guide',
+  path: '/admin/guide',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminHomeDecorationRoute = AdminHomeDecorationRouteImport.update({
+  id: '/admin/home-decoration',
+  path: '/admin/home-decoration',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminInvitesRoute = AdminInvitesRouteImport.update({
+  id: '/admin/invites',
+  path: '/admin/invites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminOrdersRoute = AdminOrdersRouteImport.update({
+  id: '/admin/orders',
+  path: '/admin/orders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPaymentAccountsRoute = AdminPaymentAccountsRouteImport.update({
+  id: '/admin/payment-accounts',
+  path: '/admin/payment-accounts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPointsMallRoute = AdminPointsMallRouteImport.update({
+  id: '/admin/points-mall',
+  path: '/admin/points-mall',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPointsRulesRoute = AdminPointsRulesRouteImport.update({
+  id: '/admin/points-rules',
+  path: '/admin/points-rules',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRankRoute = AdminRankRouteImport.update({
+  id: '/admin/rank',
+  path: '/admin/rank',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminShippingRoute = AdminShippingRouteImport.update({
+  id: '/admin/shipping',
+  path: '/admin/shipping',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminShopsRoute = AdminShopsRouteImport.update({
+  id: '/admin/shops',
+  path: '/admin/shops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminSignInRoute = AdminSignInRouteImport.update({
+  id: '/admin/sign-in',
+  path: '/admin/sign-in',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminStaffRoute = AdminStaffRouteImport.update({
+  id: '/admin/staff',
+  path: '/admin/staff',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminStockRoute = AdminStockRouteImport.update({
+  id: '/admin/stock',
+  path: '/admin/stock',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminUserTagsRoute = AdminUserTagsRouteImport.update({
+  id: '/admin/user-tags',
+  path: '/admin/user-tags',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminUsersRoute = AdminUsersRouteImport.update({
+  id: '/admin/users',
+  path: '/admin/users',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthIndexRoute = AuthIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AuthRoute,
+} as any)
+const AuthPayRoute = AuthPayRouteImport.update({
+  id: '/pay',
+  path: '/pay',
+  getParentRoute: () => AuthRoute,
+} as any)
+const AuthPlanRoute = AuthPlanRouteImport.update({
+  id: '/plan',
+  path: '/plan',
+  getParentRoute: () => AuthRoute,
+} as any)
+const AuthWelcomeRoute = AuthWelcomeRouteImport.update({
+  id: '/welcome',
+  path: '/welcome',
+  getParentRoute: () => AuthRoute,
+} as any)
+const CategoriesIdRoute = CategoriesIdRouteImport.update({
+  id: '/categories/$id',
+  path: '/categories/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DiscoverIndexRoute = DiscoverIndexRouteImport.update({
+  id: '/discover/',
+  path: '/discover/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DiscoverPostIdRoute = DiscoverPostIdRouteImport.update({
+  id: '/discover/$postId',
+  path: '/discover/$postId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DiscoverNewRoute = DiscoverNewRouteImport.update({
+  id: '/discover/new',
+  path: '/discover/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DiscoverPublishedRoute = DiscoverPublishedRouteImport.update({
+  id: '/discover/published',
+  path: '/discover/published',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExchangesIndexRoute = ExchangesIndexRouteImport.update({
+  id: '/exchanges/',
+  path: '/exchanges/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExchangesIdRoute = ExchangesIdRouteImport.update({
+  id: '/exchanges/$id',
+  path: '/exchanges/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LogisticsIdRoute = LogisticsIdRouteImport.update({
+  id: '/logistics/$id',
+  path: '/logistics/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MePostsRoute = MePostsRouteImport.update({
+  id: '/posts',
+  path: '/posts',
+  getParentRoute: () => MeRoute,
+} as any)
+const MePromoLinksRoute = MePromoLinksRouteImport.update({
+  id: '/promo-links',
+  path: '/promo-links',
+  getParentRoute: () => MeRoute,
+} as any)
+const OrdersIndexRoute = OrdersIndexRouteImport.update({
+  id: '/orders/',
+  path: '/orders/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersIdRoute = OrdersIdRouteImport.update({
+  id: '/orders/$id',
+  path: '/orders/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PointsHistoryRoute = PointsHistoryRouteImport.update({
+  id: '/history',
+  path: '/history',
+  getParentRoute: () => PointsRoute,
+} as any)
+const ProductsIdRoute = ProductsIdRouteImport.update({
+  id: '/products/$id',
+  path: '/products/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopsIndexRoute = ShopsIndexRouteImport.update({
+  id: '/shops/',
+  path: '/shops/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopsIdRoute = ShopsIdRouteImport.update({
+  id: '/shops/$id',
+  path: '/shops/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminBannersIdRoute = AdminBannersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AdminBannersRoute,
+} as any)
+const AdminBannersNewRoute = AdminBannersNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => AdminBannersRoute,
+} as any)
+const AdminExchangesIdRoute = AdminExchangesIdRouteImport.update({
+  id: '/admin/exchanges/$id',
+  path: '/admin/exchanges/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminFeedbackIdRoute = AdminFeedbackIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AdminFeedbackRoute,
+} as any)
+const AdminOrdersIdRoute = AdminOrdersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AdminOrdersRoute,
+} as any)
+const AdminPaymentAccountsIdRoute = AdminPaymentAccountsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AdminPaymentAccountsRoute,
+} as any)
 const AdminProductsIndexRoute = AdminProductsIndexRouteImport.update({
   id: '/admin/products/',
   path: '/admin/products/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const OrdersIdExchangeRoute = OrdersIdExchangeRouteImport.update({
-  id: '/exchange',
-  path: '/exchange',
-  getParentRoute: () => OrdersIdRoute,
-} as any)
-const AdminUsersIdRoute = AdminUsersIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AdminUsersRoute,
-} as any)
-const AdminShopsIdRoute = AdminShopsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AdminShopsRoute,
-} as any)
-const AdminRefundsIdRoute = AdminRefundsIdRouteImport.update({
-  id: '/admin/refunds/$id',
-  path: '/admin/refunds/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminProductsNewRoute = AdminProductsNewRouteImport.update({
-  id: '/admin/products/new',
-  path: '/admin/products/new',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminProductsIdRoute = AdminProductsIdRouteImport.update({
@@ -449,35 +454,30 @@ const AdminProductsIdRoute = AdminProductsIdRouteImport.update({
   path: '/admin/products/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminPaymentAccountsIdRoute = AdminPaymentAccountsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AdminPaymentAccountsRoute,
-} as any)
-const AdminOrdersIdRoute = AdminOrdersIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AdminOrdersRoute,
-} as any)
-const AdminFeedbackIdRoute = AdminFeedbackIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AdminFeedbackRoute,
-} as any)
-const AdminExchangesIdRoute = AdminExchangesIdRouteImport.update({
-  id: '/admin/exchanges/$id',
-  path: '/admin/exchanges/$id',
+const AdminProductsNewRoute = AdminProductsNewRouteImport.update({
+  id: '/admin/products/new',
+  path: '/admin/products/new',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminBannersNewRoute = AdminBannersNewRouteImport.update({
-  id: '/new',
-  path: '/new',
-  getParentRoute: () => AdminBannersRoute,
+const AdminRefundsIdRoute = AdminRefundsIdRouteImport.update({
+  id: '/admin/refunds/$id',
+  path: '/admin/refunds/$id',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const AdminBannersIdRoute = AdminBannersIdRouteImport.update({
+const AdminShopsIdRoute = AdminShopsIdRouteImport.update({
   id: '/$id',
   path: '/$id',
-  getParentRoute: () => AdminBannersRoute,
+  getParentRoute: () => AdminShopsRoute,
+} as any)
+const AdminUsersIdRoute = AdminUsersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AdminUsersRoute,
+} as any)
+const OrdersIdExchangeRoute = OrdersIdExchangeRouteImport.update({
+  id: '/exchange',
+  path: '/exchange',
+  getParentRoute: () => OrdersIdRoute,
 } as any)
 const AdminUsersIdPointsRoute = AdminUsersIdPointsRouteImport.update({
   id: '/points',
@@ -1041,137 +1041,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/withdraw': {
-      id: '/withdraw'
-      path: '/withdraw'
-      fullPath: '/withdraw'
-      preLoaderRoute: typeof WithdrawRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/support': {
-      id: '/support'
-      path: '/support'
-      fullPath: '/support'
-      preLoaderRoute: typeof SupportRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/settings': {
-      id: '/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof SettingsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/points-rules': {
-      id: '/points-rules'
-      path: '/points-rules'
-      fullPath: '/points-rules'
-      preLoaderRoute: typeof PointsRulesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/points': {
-      id: '/points'
-      path: '/points'
-      fullPath: '/points'
-      preLoaderRoute: typeof PointsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/new-arrivals': {
-      id: '/new-arrivals'
-      path: '/new-arrivals'
-      fullPath: '/new-arrivals'
-      preLoaderRoute: typeof NewArrivalsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/membership': {
-      id: '/membership'
-      path: '/membership'
-      fullPath: '/membership'
-      preLoaderRoute: typeof MembershipRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/me': {
-      id: '/me'
-      path: '/me'
-      fullPath: '/me'
-      preLoaderRoute: typeof MeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kyc': {
-      id: '/kyc'
-      path: '/kyc'
-      fullPath: '/kyc'
-      preLoaderRoute: typeof KycRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/invite-rules': {
-      id: '/invite-rules'
-      path: '/invite-rules'
-      fullPath: '/invite-rules'
-      preLoaderRoute: typeof InviteRulesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/hot-shops': {
-      id: '/hot-shops'
-      path: '/hot-shops'
-      fullPath: '/hot-shops'
-      preLoaderRoute: typeof HotShopsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/guide': {
-      id: '/guide'
-      path: '/guide'
-      fullPath: '/guide'
-      preLoaderRoute: typeof GuideRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/groups': {
-      id: '/groups'
-      path: '/groups'
-      fullPath: '/groups'
-      preLoaderRoute: typeof GroupsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/favorites': {
-      id: '/favorites'
-      path: '/favorites'
-      fullPath: '/favorites'
-      preLoaderRoute: typeof FavoritesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/discounts': {
-      id: '/discounts'
-      path: '/discounts'
-      fullPath: '/discounts'
-      preLoaderRoute: typeof DiscountsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/commission': {
-      id: '/commission'
-      path: '/commission'
-      fullPath: '/commission'
-      preLoaderRoute: typeof CommissionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/checkout': {
-      id: '/checkout'
-      path: '/checkout'
-      fullPath: '/checkout'
-      preLoaderRoute: typeof CheckoutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cart': {
-      id: '/cart'
-      path: '/cart'
-      fullPath: '/cart'
-      preLoaderRoute: typeof CartRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/addresses': {
@@ -1181,312 +1055,144 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AddressesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/shops/': {
-      id: '/shops/'
-      path: '/shops'
-      fullPath: '/shops/'
-      preLoaderRoute: typeof ShopsIndexRouteImport
+    '/cart': {
+      id: '/cart'
+      path: '/cart'
+      fullPath: '/cart'
+      preLoaderRoute: typeof CartRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/orders/': {
-      id: '/orders/'
-      path: '/orders'
-      fullPath: '/orders/'
-      preLoaderRoute: typeof OrdersIndexRouteImport
+    '/checkout': {
+      id: '/checkout'
+      path: '/checkout'
+      fullPath: '/checkout'
+      preLoaderRoute: typeof CheckoutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/exchanges/': {
-      id: '/exchanges/'
-      path: '/exchanges'
-      fullPath: '/exchanges/'
-      preLoaderRoute: typeof ExchangesIndexRouteImport
+    '/commission': {
+      id: '/commission'
+      path: '/commission'
+      fullPath: '/commission'
+      preLoaderRoute: typeof CommissionRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/discover/': {
-      id: '/discover/'
-      path: '/discover'
-      fullPath: '/discover/'
-      preLoaderRoute: typeof DiscoverIndexRouteImport
+    '/discounts': {
+      id: '/discounts'
+      path: '/discounts'
+      fullPath: '/discounts'
+      preLoaderRoute: typeof DiscountsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/auth/': {
-      id: '/auth/'
-      path: '/'
-      fullPath: '/auth/'
-      preLoaderRoute: typeof AuthIndexRouteImport
-      parentRoute: typeof AuthRoute
+    '/favorites': {
+      id: '/favorites'
+      path: '/favorites'
+      fullPath: '/favorites'
+      preLoaderRoute: typeof FavoritesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/groups': {
+      id: '/groups'
+      path: '/groups'
+      fullPath: '/groups'
+      preLoaderRoute: typeof GroupsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guide': {
+      id: '/guide'
+      path: '/guide'
+      fullPath: '/guide'
+      preLoaderRoute: typeof GuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hot-shops': {
+      id: '/hot-shops'
+      path: '/hot-shops'
+      fullPath: '/hot-shops'
+      preLoaderRoute: typeof HotShopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/invite-rules': {
+      id: '/invite-rules'
+      path: '/invite-rules'
+      fullPath: '/invite-rules'
+      preLoaderRoute: typeof InviteRulesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kyc': {
+      id: '/kyc'
+      path: '/kyc'
+      fullPath: '/kyc'
+      preLoaderRoute: typeof KycRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/me': {
+      id: '/me'
+      path: '/me'
+      fullPath: '/me'
+      preLoaderRoute: typeof MeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/membership': {
+      id: '/membership'
+      path: '/membership'
+      fullPath: '/membership'
+      preLoaderRoute: typeof MembershipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/new-arrivals': {
+      id: '/new-arrivals'
+      path: '/new-arrivals'
+      fullPath: '/new-arrivals'
+      preLoaderRoute: typeof NewArrivalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/points': {
+      id: '/points'
+      path: '/points'
+      fullPath: '/points'
+      preLoaderRoute: typeof PointsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/points-rules': {
+      id: '/points-rules'
+      path: '/points-rules'
+      fullPath: '/points-rules'
+      preLoaderRoute: typeof PointsRulesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/support': {
+      id: '/support'
+      path: '/support'
+      fullPath: '/support'
+      preLoaderRoute: typeof SupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/withdraw': {
+      id: '/withdraw'
+      path: '/withdraw'
+      fullPath: '/withdraw'
+      preLoaderRoute: typeof WithdrawRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/admin/': {
       id: '/admin/'
       path: '/admin'
       fullPath: '/admin/'
       preLoaderRoute: typeof AdminIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/shops/$id': {
-      id: '/shops/$id'
-      path: '/shops/$id'
-      fullPath: '/shops/$id'
-      preLoaderRoute: typeof ShopsIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/products/$id': {
-      id: '/products/$id'
-      path: '/products/$id'
-      fullPath: '/products/$id'
-      preLoaderRoute: typeof ProductsIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/points/history': {
-      id: '/points/history'
-      path: '/history'
-      fullPath: '/points/history'
-      preLoaderRoute: typeof PointsHistoryRouteImport
-      parentRoute: typeof PointsRoute
-    }
-    '/orders/$id': {
-      id: '/orders/$id'
-      path: '/orders/$id'
-      fullPath: '/orders/$id'
-      preLoaderRoute: typeof OrdersIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/me/promo-links': {
-      id: '/me/promo-links'
-      path: '/promo-links'
-      fullPath: '/me/promo-links'
-      preLoaderRoute: typeof MePromoLinksRouteImport
-      parentRoute: typeof MeRoute
-    }
-    '/me/posts': {
-      id: '/me/posts'
-      path: '/posts'
-      fullPath: '/me/posts'
-      preLoaderRoute: typeof MePostsRouteImport
-      parentRoute: typeof MeRoute
-    }
-    '/logistics/$id': {
-      id: '/logistics/$id'
-      path: '/logistics/$id'
-      fullPath: '/logistics/$id'
-      preLoaderRoute: typeof LogisticsIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/exchanges/$id': {
-      id: '/exchanges/$id'
-      path: '/exchanges/$id'
-      fullPath: '/exchanges/$id'
-      preLoaderRoute: typeof ExchangesIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/discover/published': {
-      id: '/discover/published'
-      path: '/discover/published'
-      fullPath: '/discover/published'
-      preLoaderRoute: typeof DiscoverPublishedRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/discover/new': {
-      id: '/discover/new'
-      path: '/discover/new'
-      fullPath: '/discover/new'
-      preLoaderRoute: typeof DiscoverNewRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/discover/$postId': {
-      id: '/discover/$postId'
-      path: '/discover/$postId'
-      fullPath: '/discover/$postId'
-      preLoaderRoute: typeof DiscoverPostIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/categories/$id': {
-      id: '/categories/$id'
-      path: '/categories/$id'
-      fullPath: '/categories/$id'
-      preLoaderRoute: typeof CategoriesIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/welcome': {
-      id: '/auth/welcome'
-      path: '/welcome'
-      fullPath: '/auth/welcome'
-      preLoaderRoute: typeof AuthWelcomeRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/auth/plan': {
-      id: '/auth/plan'
-      path: '/plan'
-      fullPath: '/auth/plan'
-      preLoaderRoute: typeof AuthPlanRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/auth/pay': {
-      id: '/auth/pay'
-      path: '/pay'
-      fullPath: '/auth/pay'
-      preLoaderRoute: typeof AuthPayRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/admin/users': {
-      id: '/admin/users'
-      path: '/admin/users'
-      fullPath: '/admin/users'
-      preLoaderRoute: typeof AdminUsersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/user-tags': {
-      id: '/admin/user-tags'
-      path: '/admin/user-tags'
-      fullPath: '/admin/user-tags'
-      preLoaderRoute: typeof AdminUserTagsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/stock': {
-      id: '/admin/stock'
-      path: '/admin/stock'
-      fullPath: '/admin/stock'
-      preLoaderRoute: typeof AdminStockRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/staff': {
-      id: '/admin/staff'
-      path: '/admin/staff'
-      fullPath: '/admin/staff'
-      preLoaderRoute: typeof AdminStaffRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/sign-in': {
-      id: '/admin/sign-in'
-      path: '/admin/sign-in'
-      fullPath: '/admin/sign-in'
-      preLoaderRoute: typeof AdminSignInRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/shops': {
-      id: '/admin/shops'
-      path: '/admin/shops'
-      fullPath: '/admin/shops'
-      preLoaderRoute: typeof AdminShopsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/shipping': {
-      id: '/admin/shipping'
-      path: '/admin/shipping'
-      fullPath: '/admin/shipping'
-      preLoaderRoute: typeof AdminShippingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/rank': {
-      id: '/admin/rank'
-      path: '/admin/rank'
-      fullPath: '/admin/rank'
-      preLoaderRoute: typeof AdminRankRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/points-rules': {
-      id: '/admin/points-rules'
-      path: '/admin/points-rules'
-      fullPath: '/admin/points-rules'
-      preLoaderRoute: typeof AdminPointsRulesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/points-mall': {
-      id: '/admin/points-mall'
-      path: '/admin/points-mall'
-      fullPath: '/admin/points-mall'
-      preLoaderRoute: typeof AdminPointsMallRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/payment-accounts': {
-      id: '/admin/payment-accounts'
-      path: '/admin/payment-accounts'
-      fullPath: '/admin/payment-accounts'
-      preLoaderRoute: typeof AdminPaymentAccountsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/orders': {
-      id: '/admin/orders'
-      path: '/admin/orders'
-      fullPath: '/admin/orders'
-      preLoaderRoute: typeof AdminOrdersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/invites': {
-      id: '/admin/invites'
-      path: '/admin/invites'
-      fullPath: '/admin/invites'
-      preLoaderRoute: typeof AdminInvitesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/home-decoration': {
-      id: '/admin/home-decoration'
-      path: '/admin/home-decoration'
-      fullPath: '/admin/home-decoration'
-      preLoaderRoute: typeof AdminHomeDecorationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/guide': {
-      id: '/admin/guide'
-      path: '/admin/guide'
-      fullPath: '/admin/guide'
-      preLoaderRoute: typeof AdminGuideRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/groups': {
-      id: '/admin/groups'
-      path: '/admin/groups'
-      fullPath: '/admin/groups'
-      preLoaderRoute: typeof AdminGroupsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/feedback': {
-      id: '/admin/feedback'
-      path: '/admin/feedback'
-      fullPath: '/admin/feedback'
-      preLoaderRoute: typeof AdminFeedbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/config': {
-      id: '/admin/config'
-      path: '/admin/config'
-      fullPath: '/admin/config'
-      preLoaderRoute: typeof AdminConfigRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/commission': {
-      id: '/admin/commission'
-      path: '/admin/commission'
-      fullPath: '/admin/commission'
-      preLoaderRoute: typeof AdminCommissionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/categories': {
-      id: '/admin/categories'
-      path: '/admin/categories'
-      fullPath: '/admin/categories'
-      preLoaderRoute: typeof AdminCategoriesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/banners': {
-      id: '/admin/banners'
-      path: '/admin/banners'
-      fullPath: '/admin/banners'
-      preLoaderRoute: typeof AdminBannersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/analytics': {
-      id: '/admin/analytics'
-      path: '/admin/analytics'
-      fullPath: '/admin/analytics'
-      preLoaderRoute: typeof AdminAnalyticsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/after-sales': {
@@ -1496,46 +1202,347 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminAfterSalesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/analytics': {
+      id: '/admin/analytics'
+      path: '/admin/analytics'
+      fullPath: '/admin/analytics'
+      preLoaderRoute: typeof AdminAnalyticsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/banners': {
+      id: '/admin/banners'
+      path: '/admin/banners'
+      fullPath: '/admin/banners'
+      preLoaderRoute: typeof AdminBannersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/categories': {
+      id: '/admin/categories'
+      path: '/admin/categories'
+      fullPath: '/admin/categories'
+      preLoaderRoute: typeof AdminCategoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/commission': {
+      id: '/admin/commission'
+      path: '/admin/commission'
+      fullPath: '/admin/commission'
+      preLoaderRoute: typeof AdminCommissionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/config': {
+      id: '/admin/config'
+      path: '/admin/config'
+      fullPath: '/admin/config'
+      preLoaderRoute: typeof AdminConfigRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/feedback': {
+      id: '/admin/feedback'
+      path: '/admin/feedback'
+      fullPath: '/admin/feedback'
+      preLoaderRoute: typeof AdminFeedbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/groups': {
+      id: '/admin/groups'
+      path: '/admin/groups'
+      fullPath: '/admin/groups'
+      preLoaderRoute: typeof AdminGroupsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/guide': {
+      id: '/admin/guide'
+      path: '/admin/guide'
+      fullPath: '/admin/guide'
+      preLoaderRoute: typeof AdminGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/home-decoration': {
+      id: '/admin/home-decoration'
+      path: '/admin/home-decoration'
+      fullPath: '/admin/home-decoration'
+      preLoaderRoute: typeof AdminHomeDecorationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/invites': {
+      id: '/admin/invites'
+      path: '/admin/invites'
+      fullPath: '/admin/invites'
+      preLoaderRoute: typeof AdminInvitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/orders': {
+      id: '/admin/orders'
+      path: '/admin/orders'
+      fullPath: '/admin/orders'
+      preLoaderRoute: typeof AdminOrdersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/payment-accounts': {
+      id: '/admin/payment-accounts'
+      path: '/admin/payment-accounts'
+      fullPath: '/admin/payment-accounts'
+      preLoaderRoute: typeof AdminPaymentAccountsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/points-mall': {
+      id: '/admin/points-mall'
+      path: '/admin/points-mall'
+      fullPath: '/admin/points-mall'
+      preLoaderRoute: typeof AdminPointsMallRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/points-rules': {
+      id: '/admin/points-rules'
+      path: '/admin/points-rules'
+      fullPath: '/admin/points-rules'
+      preLoaderRoute: typeof AdminPointsRulesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/rank': {
+      id: '/admin/rank'
+      path: '/admin/rank'
+      fullPath: '/admin/rank'
+      preLoaderRoute: typeof AdminRankRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/shipping': {
+      id: '/admin/shipping'
+      path: '/admin/shipping'
+      fullPath: '/admin/shipping'
+      preLoaderRoute: typeof AdminShippingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/shops': {
+      id: '/admin/shops'
+      path: '/admin/shops'
+      fullPath: '/admin/shops'
+      preLoaderRoute: typeof AdminShopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/sign-in': {
+      id: '/admin/sign-in'
+      path: '/admin/sign-in'
+      fullPath: '/admin/sign-in'
+      preLoaderRoute: typeof AdminSignInRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/staff': {
+      id: '/admin/staff'
+      path: '/admin/staff'
+      fullPath: '/admin/staff'
+      preLoaderRoute: typeof AdminStaffRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/stock': {
+      id: '/admin/stock'
+      path: '/admin/stock'
+      fullPath: '/admin/stock'
+      preLoaderRoute: typeof AdminStockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/user-tags': {
+      id: '/admin/user-tags'
+      path: '/admin/user-tags'
+      fullPath: '/admin/user-tags'
+      preLoaderRoute: typeof AdminUserTagsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/users': {
+      id: '/admin/users'
+      path: '/admin/users'
+      fullPath: '/admin/users'
+      preLoaderRoute: typeof AdminUsersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth/': {
+      id: '/auth/'
+      path: '/'
+      fullPath: '/auth/'
+      preLoaderRoute: typeof AuthIndexRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/auth/pay': {
+      id: '/auth/pay'
+      path: '/pay'
+      fullPath: '/auth/pay'
+      preLoaderRoute: typeof AuthPayRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/auth/plan': {
+      id: '/auth/plan'
+      path: '/plan'
+      fullPath: '/auth/plan'
+      preLoaderRoute: typeof AuthPlanRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/auth/welcome': {
+      id: '/auth/welcome'
+      path: '/welcome'
+      fullPath: '/auth/welcome'
+      preLoaderRoute: typeof AuthWelcomeRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/categories/$id': {
+      id: '/categories/$id'
+      path: '/categories/$id'
+      fullPath: '/categories/$id'
+      preLoaderRoute: typeof CategoriesIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/discover/': {
+      id: '/discover/'
+      path: '/discover'
+      fullPath: '/discover/'
+      preLoaderRoute: typeof DiscoverIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/discover/$postId': {
+      id: '/discover/$postId'
+      path: '/discover/$postId'
+      fullPath: '/discover/$postId'
+      preLoaderRoute: typeof DiscoverPostIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/discover/new': {
+      id: '/discover/new'
+      path: '/discover/new'
+      fullPath: '/discover/new'
+      preLoaderRoute: typeof DiscoverNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/discover/published': {
+      id: '/discover/published'
+      path: '/discover/published'
+      fullPath: '/discover/published'
+      preLoaderRoute: typeof DiscoverPublishedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exchanges/': {
+      id: '/exchanges/'
+      path: '/exchanges'
+      fullPath: '/exchanges/'
+      preLoaderRoute: typeof ExchangesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exchanges/$id': {
+      id: '/exchanges/$id'
+      path: '/exchanges/$id'
+      fullPath: '/exchanges/$id'
+      preLoaderRoute: typeof ExchangesIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/logistics/$id': {
+      id: '/logistics/$id'
+      path: '/logistics/$id'
+      fullPath: '/logistics/$id'
+      preLoaderRoute: typeof LogisticsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/me/posts': {
+      id: '/me/posts'
+      path: '/posts'
+      fullPath: '/me/posts'
+      preLoaderRoute: typeof MePostsRouteImport
+      parentRoute: typeof MeRoute
+    }
+    '/me/promo-links': {
+      id: '/me/promo-links'
+      path: '/promo-links'
+      fullPath: '/me/promo-links'
+      preLoaderRoute: typeof MePromoLinksRouteImport
+      parentRoute: typeof MeRoute
+    }
+    '/orders/': {
+      id: '/orders/'
+      path: '/orders'
+      fullPath: '/orders/'
+      preLoaderRoute: typeof OrdersIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders/$id': {
+      id: '/orders/$id'
+      path: '/orders/$id'
+      fullPath: '/orders/$id'
+      preLoaderRoute: typeof OrdersIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/points/history': {
+      id: '/points/history'
+      path: '/history'
+      fullPath: '/points/history'
+      preLoaderRoute: typeof PointsHistoryRouteImport
+      parentRoute: typeof PointsRoute
+    }
+    '/products/$id': {
+      id: '/products/$id'
+      path: '/products/$id'
+      fullPath: '/products/$id'
+      preLoaderRoute: typeof ProductsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shops/': {
+      id: '/shops/'
+      path: '/shops'
+      fullPath: '/shops/'
+      preLoaderRoute: typeof ShopsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shops/$id': {
+      id: '/shops/$id'
+      path: '/shops/$id'
+      fullPath: '/shops/$id'
+      preLoaderRoute: typeof ShopsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/banners/$id': {
+      id: '/admin/banners/$id'
+      path: '/$id'
+      fullPath: '/admin/banners/$id'
+      preLoaderRoute: typeof AdminBannersIdRouteImport
+      parentRoute: typeof AdminBannersRoute
+    }
+    '/admin/banners/new': {
+      id: '/admin/banners/new'
+      path: '/new'
+      fullPath: '/admin/banners/new'
+      preLoaderRoute: typeof AdminBannersNewRouteImport
+      parentRoute: typeof AdminBannersRoute
+    }
+    '/admin/exchanges/$id': {
+      id: '/admin/exchanges/$id'
+      path: '/admin/exchanges/$id'
+      fullPath: '/admin/exchanges/$id'
+      preLoaderRoute: typeof AdminExchangesIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/feedback/$id': {
+      id: '/admin/feedback/$id'
+      path: '/$id'
+      fullPath: '/admin/feedback/$id'
+      preLoaderRoute: typeof AdminFeedbackIdRouteImport
+      parentRoute: typeof AdminFeedbackRoute
+    }
+    '/admin/orders/$id': {
+      id: '/admin/orders/$id'
+      path: '/$id'
+      fullPath: '/admin/orders/$id'
+      preLoaderRoute: typeof AdminOrdersIdRouteImport
+      parentRoute: typeof AdminOrdersRoute
+    }
+    '/admin/payment-accounts/$id': {
+      id: '/admin/payment-accounts/$id'
+      path: '/$id'
+      fullPath: '/admin/payment-accounts/$id'
+      preLoaderRoute: typeof AdminPaymentAccountsIdRouteImport
+      parentRoute: typeof AdminPaymentAccountsRoute
+    }
     '/admin/products/': {
       id: '/admin/products/'
       path: '/admin/products'
       fullPath: '/admin/products/'
       preLoaderRoute: typeof AdminProductsIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/orders/$id/exchange': {
-      id: '/orders/$id/exchange'
-      path: '/exchange'
-      fullPath: '/orders/$id/exchange'
-      preLoaderRoute: typeof OrdersIdExchangeRouteImport
-      parentRoute: typeof OrdersIdRoute
-    }
-    '/admin/users/$id': {
-      id: '/admin/users/$id'
-      path: '/$id'
-      fullPath: '/admin/users/$id'
-      preLoaderRoute: typeof AdminUsersIdRouteImport
-      parentRoute: typeof AdminUsersRoute
-    }
-    '/admin/shops/$id': {
-      id: '/admin/shops/$id'
-      path: '/$id'
-      fullPath: '/admin/shops/$id'
-      preLoaderRoute: typeof AdminShopsIdRouteImport
-      parentRoute: typeof AdminShopsRoute
-    }
-    '/admin/refunds/$id': {
-      id: '/admin/refunds/$id'
-      path: '/admin/refunds/$id'
-      fullPath: '/admin/refunds/$id'
-      preLoaderRoute: typeof AdminRefundsIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin/products/new': {
-      id: '/admin/products/new'
-      path: '/admin/products/new'
-      fullPath: '/admin/products/new'
-      preLoaderRoute: typeof AdminProductsNewRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/products/$id': {
@@ -1545,47 +1552,40 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminProductsIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/payment-accounts/$id': {
-      id: '/admin/payment-accounts/$id'
-      path: '/$id'
-      fullPath: '/admin/payment-accounts/$id'
-      preLoaderRoute: typeof AdminPaymentAccountsIdRouteImport
-      parentRoute: typeof AdminPaymentAccountsRoute
-    }
-    '/admin/orders/$id': {
-      id: '/admin/orders/$id'
-      path: '/$id'
-      fullPath: '/admin/orders/$id'
-      preLoaderRoute: typeof AdminOrdersIdRouteImport
-      parentRoute: typeof AdminOrdersRoute
-    }
-    '/admin/feedback/$id': {
-      id: '/admin/feedback/$id'
-      path: '/$id'
-      fullPath: '/admin/feedback/$id'
-      preLoaderRoute: typeof AdminFeedbackIdRouteImport
-      parentRoute: typeof AdminFeedbackRoute
-    }
-    '/admin/exchanges/$id': {
-      id: '/admin/exchanges/$id'
-      path: '/admin/exchanges/$id'
-      fullPath: '/admin/exchanges/$id'
-      preLoaderRoute: typeof AdminExchangesIdRouteImport
+    '/admin/products/new': {
+      id: '/admin/products/new'
+      path: '/admin/products/new'
+      fullPath: '/admin/products/new'
+      preLoaderRoute: typeof AdminProductsNewRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin/banners/new': {
-      id: '/admin/banners/new'
-      path: '/new'
-      fullPath: '/admin/banners/new'
-      preLoaderRoute: typeof AdminBannersNewRouteImport
-      parentRoute: typeof AdminBannersRoute
+    '/admin/refunds/$id': {
+      id: '/admin/refunds/$id'
+      path: '/admin/refunds/$id'
+      fullPath: '/admin/refunds/$id'
+      preLoaderRoute: typeof AdminRefundsIdRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/admin/banners/$id': {
-      id: '/admin/banners/$id'
+    '/admin/shops/$id': {
+      id: '/admin/shops/$id'
       path: '/$id'
-      fullPath: '/admin/banners/$id'
-      preLoaderRoute: typeof AdminBannersIdRouteImport
-      parentRoute: typeof AdminBannersRoute
+      fullPath: '/admin/shops/$id'
+      preLoaderRoute: typeof AdminShopsIdRouteImport
+      parentRoute: typeof AdminShopsRoute
+    }
+    '/admin/users/$id': {
+      id: '/admin/users/$id'
+      path: '/$id'
+      fullPath: '/admin/users/$id'
+      preLoaderRoute: typeof AdminUsersIdRouteImport
+      parentRoute: typeof AdminUsersRoute
+    }
+    '/orders/$id/exchange': {
+      id: '/orders/$id/exchange'
+      path: '/exchange'
+      fullPath: '/orders/$id/exchange'
+      preLoaderRoute: typeof OrdersIdExchangeRouteImport
+      parentRoute: typeof OrdersIdRoute
     }
     '/admin/users/$id/points': {
       id: '/admin/users/$id/points'
@@ -1801,3 +1801,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

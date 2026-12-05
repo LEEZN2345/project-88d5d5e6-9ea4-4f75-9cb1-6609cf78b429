@@ -26,11 +26,11 @@ import {
 
 export const Route = createFileRoute("/products/$id")({
   component: ProductDetail,
-  validateSearch: (search: Record<string, unknown>) => {
+  validateSearch: (search: Record<string, unknown>): { tier?: TierKey } => {
     const tier = search.tier;
-    return {
-      tier: tier === "group" || tier === "bulk" || tier === "solo" ? (tier as TierKey) : undefined,
-    };
+    return tier === "group" || tier === "bulk" || tier === "solo"
+      ? { tier }
+      : {};
   },
   notFoundComponent: () => (
     <MobileShell>
